@@ -64,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=26">
+  <link rel="stylesheet" href="css/style.css?v=27">
 </head>
 <body>
   <!-- Global Terminal Canvas Background -->
@@ -96,7 +96,8 @@
       <button class="nav-btn" data-target="usp">[03] 選ばれる理由</button>
       <button class="nav-btn" data-target="ai-diagnosis">[04] AI補助金診断</button>
       <button class="nav-btn" data-target="pricing">[05] 料金体系</button>
-      <button class="nav-btn" data-target="profile">[06] プロフィール</button>
+      <button class="nav-btn" data-target="works">[06] 制作実績</button>
+      <button class="nav-btn" data-target="profile">[07] プロフィール</button>
       <button class="nav-btn highlight" data-target="contact">[EXE] お問い合わせ</button>
     </nav>
   </header>
@@ -431,7 +432,147 @@
       </div>
     </section>
 
-    <!-- [06] PROFILE -->
+    <!-- [06] WORKS -->
+    <section class="screen-section" id="works">
+      <div class="container container-wide">
+        <h2 class="section-title">> 制作実績 (WORKS)</h2>
+        <div class="system-msg system-msg-mb">
+          <span class="prompt">> INFO:</span> これまでに企画・開発したアプリやツールの一部です。<br>
+          どれも代表の小峯が、AIを開発パートナーにして、設計から公開まで一人で手がけています。「うちの仕事にも使えそう」と思ったら、お気軽にご相談ください。
+        </div>
+
+        <h3 class="works-category"><span class="neon-text">[A]</span> お店・事業者向けツール</h3>
+        <div class="works-grid">
+          <article class="work-card" data-accent="green">
+            <div class="work-card-header"><span class="work-uid">WORK_01</span><span class="work-type">Webアプリ</span></div>
+            <h4 class="work-title">Googleクチコミ 返信ジェネレーター</h4>
+            <dl class="work-body">
+              <dt>お悩み</dt>
+              <dd>クチコミへの返信が追いつかない。毎回の文面を考えるのに時間がかかる。</dd>
+              <dt>つくったもの</dt>
+              <dd>Googleマップのクチコミを取り込み、AIが内容に合わせた返信案を作成。「短く」「丁寧に」などをワンクリックで調整し、人が確認してから投稿します。店舗ごとに自動返信にも切り替えられます。</dd>
+            </dl>
+            <ul class="work-tags"><li>AI文章生成</li><li>Googleビジネスプロフィール連携</li><li>複数店舗対応</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="magenta">
+            <div class="work-card-header"><span class="work-uid">WORK_02</span><span class="work-type">Webアプリ＋Chrome拡張</span></div>
+            <h4 class="work-title">ホットペッパービューティー 口コミ返信アシスタント</h4>
+            <dl class="work-body">
+              <dt>お悩み</dt>
+              <dd>サロンの口コミ返信を、もっと早く・質を揃えて出したい。ただ、ホットペッパービューティーには口コミを扱う公式の仕組み（API）がない。</dd>
+              <dt>つくったもの</dt>
+              <dd>Chrome拡張でサロンボードから口コミを読み込み、AIが返信案を作成。承認した文面を返信欄に下書きします。投稿ボタンは自動では押さず、最後は必ず人が確認する設計です。</dd>
+            </dl>
+            <ul class="work-tags"><li>AI文章生成</li><li>Chrome拡張</li><li>美容サロン向け</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="cyan">
+            <div class="work-card-header"><span class="work-uid">WORK_03</span><span class="work-type">Webアプリ</span></div>
+            <h4 class="work-title">AIO診断書（AI検索 対応度診断）</h4>
+            <dl class="work-body">
+              <dt>お悩み</dt>
+              <dd>ChatGPTなどのAI検索で、自社のホームページがちゃんと紹介されるのか分からない。</dd>
+              <dt>つくったもの</dt>
+              <dd>URLを入れるだけで、AI検索への対応度を100点満点で診断。改善点をまとめ、お客様向けの報告書をPDF・PowerPointで出力します。Web制作会社が自社の名前・ロゴで使える版も提供しています。</dd>
+            </dl>
+            <ul class="work-tags"><li>AI検索対策</li><li>報告書の自動作成</li><li>他社ブランド版（OEM）</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="gold">
+            <div class="work-card-header"><span class="work-uid">WORK_04</span><span class="work-type">業務自動化ツール</span></div>
+            <h4 class="work-title">ブログ記事 自動生成＆投稿システム</h4>
+            <dl class="work-body">
+              <dt>お悩み</dt>
+              <dd>集客のためにブログを続けたいが、記事を書く時間が取れない。（観光業のお客様の事例）</dd>
+              <dt>つくったもの</dt>
+              <dd>キーワードの一覧を渡すと、AIが地域に特化した記事を作成し、観光スポットの写真を添えてWordPressに下書き保存します。Search Consoleの数字から伸び悩んでいる記事を見つけ、改善にもつなげます。</dd>
+            </dl>
+            <ul class="work-tags"><li>AI記事作成</li><li>WordPress連携</li><li>Search Console連携</li></ul>
+          </article>
+        </div>
+
+        <h3 class="works-category mt-40"><span class="neon-text">[B]</span> 自社開発のアプリ・サービス</h3>
+        <div class="works-grid">
+          <article class="work-card" data-accent="cyan">
+            <div class="work-card-header"><span class="work-uid">WORK_05</span><span class="work-type">iPhone / Android アプリ</span></div>
+            <h4 class="work-title">Endurance Race Manager</h4>
+            <dl class="work-body">
+              <dt>どんなアプリ？</dt>
+              <dd>耐久レースのチーム向けに、燃料計算・ピット戦略・走行の記録をまとめたアプリ。車のOBD（Bluetooth）から走行データを取り込み、チーム全員でリアルタイムに共有できます。チームの人数に合わせた月額プランの課金まで組み込んでいます。</dd>
+            </dl>
+            <ul class="work-tags"><li>ネイティブアプリ</li><li>Bluetooth連携</li><li>サブスク課金</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="gold">
+            <div class="work-card-header"><span class="work-uid">WORK_06</span><span class="work-type">SNSアプリ</span></div>
+            <h4 class="work-title">Show6（6秒動画の大喜利SNS）</h4>
+            <dl class="work-body">
+              <dt>どんなアプリ？</dt>
+              <dd>お題に「6秒の動画」で答える大喜利SNS。反応は「いいね」ではなく「クスッ」「ワハハ」「爆笑」の3段階で、お題ごとのランキングもあります。通報・ブロック・NGワードなど、安心して使うための機能もひととおり備えています。</dd>
+            </dl>
+            <ul class="work-tags"><li>動画投稿</li><li>iPhone / Android / Web</li><li>LINE・Googleログイン</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="green">
+            <div class="work-card-header"><span class="work-uid">WORK_07</span><span class="work-type">Webアプリ</span></div>
+            <h4 class="work-title">バスケットボール上達ノート</h4>
+            <dl class="work-body">
+              <dt>どんなアプリ？</dt>
+              <dd>自己分析から練習メニュー作り、記録、振り返りまでを毎日くり返す、選手専属のスキルコーチアプリ。10秒ほどの動画からAIがシュートフォームを分析します。コーチがチームの選手の記録を確認できる機能もあります。</dd>
+            </dl>
+            <ul class="work-tags"><li>AIコーチ</li><li>動画フォーム分析</li><li>チーム管理</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="magenta">
+            <div class="work-card-header"><span class="work-uid">WORK_08</span><span class="work-type">Webアプリ</span></div>
+            <h4 class="work-title">ミライねこ（愛猫の健康予測）</h4>
+            <dl class="work-body">
+              <dt>どんなアプリ？</dt>
+              <dd>今の育て方を続けたとき、3年後の愛猫の健康がどうなりそうかをスコアで見える化。毎日の記録・思い出アルバム・SNS風タイムラインで、楽しく続けられるようにしています。データは端末の中だけに保存します。</dd>
+            </dl>
+            <ul class="work-tags"><li>健康管理</li><li>予測スコア</li><li>SNSシェア</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="cyan">
+            <div class="work-card-header"><span class="work-uid">WORK_09</span><span class="work-type">Webメディア運営</span></div>
+            <h4 class="work-title">DreamTact Select</h4>
+            <dl class="work-body">
+              <dt>どんなサービス？</dt>
+              <dd>おすすめ商品を紹介するレビューメディア。商品選び・記事作成・デザイン・規約チェックを、役割の違う11のAIエージェントが分担して運営する仕組みを作りました。</dd>
+            </dl>
+            <ul class="work-tags"><li>AIエージェント</li><li>メディア運営の自動化</li></ul>
+          </article>
+
+          <article class="work-card" data-accent="gold">
+            <div class="work-card-header"><span class="work-uid">WORK_10</span><span class="work-type">ゲーム（試作）</span></div>
+            <h4 class="work-title">Pet Café Tycoon（Roblox）</h4>
+            <dl class="work-body">
+              <dt>どんなゲーム？</dt>
+              <dd>卵からペットを育て、カフェに配置して売上を伸ばすRobloxゲームの試作版。39種類のペットを、画像素材を使わずプログラムだけで描き分けています。</dd>
+            </dl>
+            <ul class="work-tags"><li>Roblox</li><li>ゲーム設計</li></ul>
+          </article>
+        </div>
+
+        <h3 class="works-category mt-40"><span class="neon-text">[C]</span> Webサイト・小さなツール・講座</h3>
+        <ul class="works-list">
+          <li><span class="cyber-gold">[WEB]</span> フォトグラファー様の公式サイト制作（ニューボーンフォト・七五三など）</li>
+          <li><span class="cyber-gold">[LINE]</span> LINEの中で使える「DX診断」ミニアプリ</li>
+          <li><span class="cyber-gold">[TOOL]</span> 過去のデータから数値を予測する、重回帰分析ツール</li>
+          <li><span class="cyber-gold">[TOOL]</span> 住所から緯度・経度をまとめて調べるツール</li>
+          <li><span class="cyber-gold">[TOOL]</span> Outlookの予定とプロジェクト全体の日程を、1画面で見える化するタイムライン</li>
+          <li><span class="cyber-gold">[EDU]</span> バイブコーディング講座（全4回）― AIを相棒に、アプリを作る力を身につける講座</li>
+        </ul>
+        <p class="log-text mt-20 works-note">※ このほか、企業内で使う業務システム（受注・シフト管理、データ照合など）の開発実績もあります。守秘のため掲載していません。</p>
+
+        <div class="cta-container mt-40">
+          <button class="btn btn-cyber trigger-nav" data-target="contact">> 似たものを作りたい・相談する (Contact)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- [07] PROFILE -->
     <section class="screen-section" id="profile">
       <div class="container container-medium">
         <h2 class="section-title">> 代表プロフィール</h2>
