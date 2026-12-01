@@ -1108,3 +1108,102 @@ body::before {
     grid-template-columns: 1fr;
   }
 }
+
+/* Works (制作実績) */
+.works-category {
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  color: var(--text-main);
+  margin-bottom: 15px;
+}
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.work-card {
+  background: rgba(10, 15, 20, 0.9);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  border-top: 3px solid var(--cyber-cyan);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+.work-card[data-accent="gold"]    { border-top-color: var(--cyber-gold); }
+.work-card[data-accent="green"]   { border-top-color: var(--neon-green); }
+.work-card[data-accent="magenta"] { border-top-color: #e040fb; }
+.work-card:hover {
+  border-color: rgba(0, 255, 65, 0.5);
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.12);
+  transform: translateY(-2px);
+}
+.work-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 8px 15px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+.work-uid { color: var(--neon-green); }
+.work-type { color: var(--text-dim); text-align: right; }
+.work-title {
+  padding: 18px 20px 6px;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: var(--cyber-cyan);
+}
+.work-body { padding: 6px 20px 10px; flex: 1; }
+.work-body dt {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--cyber-gold);
+  margin-top: 10px;
+}
+.work-body dd {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-top: 4px;
+}
+.work-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px 20px 18px;
+  border-top: 1px dotted rgba(255, 255, 255, 0.1);
+}
+.work-tags li {
+  font-size: 0.8rem;
+  color: var(--neon-green);
+  background: rgba(0, 255, 65, 0.08);
+  border: 1px solid rgba(0, 255, 65, 0.2);
+  padding: 3px 8px;
+}
+.works-list {
+  list-style: none;
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.9;
+  border-left: 2px solid rgba(0, 255, 65, 0.3);
+  padding-left: 15px;
+}
+.works-note { font-size: 0.85rem; line-height: 1.7; }
+@media (max-width: 768px) {
+  .works-grid { grid-template-columns: 1fr; }
+  .work-card-header { font-size: 0.8rem; }
+  .works-category { font-size: 1.05rem; }
+}
+
+/* ナビが9項目になったため、中くらいの画面幅で詰めて収める */
+@media (min-width: 769px) and (max-width: 1500px) {
+  .nav-links { gap: 8px; }
+  .nav-btn { padding: 6px 10px; font-size: 0.82rem; }
+}
+@media (min-width: 1200px) {
+  .nav-btn { white-space: nowrap; }
+}
