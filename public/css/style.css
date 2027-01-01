@@ -1199,11 +1199,58 @@ body::before {
   .works-category { font-size: 1.05rem; }
 }
 
-/* ナビが9項目になったため、中くらいの画面幅で詰めて収める */
-@media (min-width: 769px) and (max-width: 1500px) {
-  .nav-links { gap: 8px; }
-  .nav-btn { padding: 6px 10px; font-size: 0.82rem; }
-}
-@media (min-width: 1200px) {
+/* ナビの項目が多いため、詰めて収め、入りきらない幅では項目ごとに折り返す */
+@media (min-width: 769px) {
+  .nav-links { flex-wrap: wrap; gap: 8px; }
   .nav-btn { white-space: nowrap; }
+}
+@media (min-width: 769px) and (max-width: 1500px) {
+  .nav-btn { padding: 6px 8px; font-size: 0.8rem; }
+}
+
+/* =============================================
+   Note Column Section
+   ============================================= */
+#column.screen-section { padding-top: 70px; }
+.note-lead { color: #ccc; margin-bottom: 25px; line-height: 1.7; }
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.note-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(10, 15, 20, 0.9);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  color: var(--text-main);
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.note-card:hover,
+.note-card:focus-visible {
+  border-color: var(--cyber-cyan);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.15);
+}
+.note-thumb {
+  aspect-ratio: 1280 / 670;
+  background: #0a0f14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.note-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.note-noimg { font-family: var(--font-mono); color: #8a8a8a; }
+.note-body { display: flex; flex-direction: column; gap: 10px; padding: 18px; flex: 1; }
+.note-date { font-family: var(--font-mono); font-size: 0.85rem; color: var(--neon-green); }
+.note-title { font-size: 1rem; line-height: 1.5; color: #fff; }
+.note-text { font-size: 0.88rem; line-height: 1.7; color: #aaa; }
+.note-more { margin-top: auto; font-size: 0.85rem; color: var(--cyber-cyan); }
+@media (max-width: 1000px) {
+  .note-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 768px) {
+  #column.screen-section { padding-top: 20px; }
+  .note-grid { grid-template-columns: 1fr; }
 }

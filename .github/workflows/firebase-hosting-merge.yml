@@ -6,12 +6,19 @@ on:
   push:
     branches:
       - main
+  # noteの新着記事を反映するため、毎日 朝6:17（日本時間）にも公開し直す
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: echo "Skip build"
+      # 定期実行で取得に失敗したら公開せず、今のHPをそのまま残す
+      - name: noteの記事一覧を更新
+        run: python3 scripts/update_note.py
+        continue-on-error: ${{ github.event_name == 'push' }}
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
