@@ -419,12 +419,15 @@ body::before {
 .avatar-box {
   width: 150px; text-align: center;
 }
-.avatar-placeholder {
+.avatar-frame {
   width: 150px; height: 150px;
-  border: 1px dashed var(--cyber-cyan);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-mono); font-size: 0.8rem; color: var(--cyber-cyan);
+  border: 2px solid var(--cyber-cyan);
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
 }
+/* 画像の四隅の白が縁に出ないよう、わずかに拡大する */
+.avatar-frame img { width: 100%; height: 100%; display: block; object-fit: cover; transform: scale(1.04); }
 .profile-data ul { list-style: none; }
 .profile-data li { margin-bottom: 10px; font-family: var(--font-mono); color: #ddd; }
 .data-key { display: inline-block; width: 80px; color: var(--text-dim); }
